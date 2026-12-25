@@ -1,0 +1,295 @@
+safe_text,intent,pred
+хочу погасить долг...,billing_consultation,create_ticket
+где мой лицевой счет...,billing_consultation,create_ticket
+не могу найти свой счет...,billing_consultation,create_ticket
+изменилась сумма в квитанции...,billing_consultation,create_ticket
+почему вырос тариф...,billing_consultation,create_ticket
+когда будет перерасчет...,billing_consultation,create_ticket
+льготная оплата...,billing_consultation,create_ticket
+субсидия на оплату...,billing_consultation,create_ticket
+как оформить льготу...,billing_consultation,create_ticket
+телефон бухгалтерии...,billing_consultation,billing_consultation
+номер бухгалтерии...,billing_consultation,billing_consultation
+как связаться с бухгалтерией...,billing_consultation,billing_consultation
+соедините с бухгалтером...,billing_consultation,billing_consultation
+хочу поговорить с бухгалтером...,billing_consultation,billing_consultation
+бухгалтерия работает сегодня...,billing_consultation,billing_consultation
+когда работает бухгалтерия...,billing_consultation,billing_consultation
+график работы бухгалтерии...,billing_consultation,billing_consultation
+здравствуйте эта компания фрагмент беспокоит нет б...,billing_consultation,no_request_accidental_call
+здравствуйте я вот хотела узнать как квитанцию про...,billing_consultation,no_request_accidental_call
+оно примите пожалуйста заявку ента в микрорайоне м...,check_ticket_status,no_request_accidental_call
+здравствуйте меня зовут денис самаровской один чет...,check_ticket_status,no_request_accidental_call
+как я название вот так здравствуйте я только что з...,check_ticket_status,no_request_accidental_call
+девушка я где-то в районе тридцати минут назад под...,check_ticket_status,no_request_accidental_call
+солнечная пять квартира двенадцать зеленоградск по...,check_ticket_status,no_request_accidental_call
+але добрый день это вас беспокоит диспетчерская ми...,check_ticket_status,no_request_accidental_call
+здравствуйте это голландская шестнадцать квартира ...,check_ticket_status,no_request_accidental_call
+здравствуйте только что звонила с вами разговарива...,check_ticket_status,no_request_accidental_call
+добрый вечер маргарита с утра оставляла заявочку п...,check_ticket_status,no_request_accidental_call
+здравствуйте институтская тринадцать корпус один к...,check_ticket_status,no_request_accidental_call
+здравствуй девушка на секунду сказать пожалуйста в...,check_ticket_status,no_request_accidental_call
+до сих пор не поменяли счётчик не пришёл пейджер о...,check_ticket_status,no_request_accidental_call
+здравствуйте пятьдесят три тридцать четыре сорок п...,check_ticket_status,no_request_accidental_call
+здравствуйте девушка я хочу узнать когда дадут ото...,check_ticket_status,no_request_accidental_call
+алло здрасьте скажите пожалуйста счёте приняли зая...,check_ticket_status,no_request_accidental_call
+они помогут здравствуй девушка я опоздал про фурга...,check_ticket_status,no_request_accidental_call
+здравствуйте подскажите пожалуйста какие на пять п...,check_ticket_status,no_request_accidental_call
+да добрый день а у вас улица головина и дела их мо...,check_ticket_status,no_request_accidental_call
+двенадцать а семнадцать о второй подвал канализаци...,check_ticket_status,no_request_accidental_call
+здравствуйте подскажите пожалуйста бородино десять...,check_ticket_status,no_request_accidental_call
+а здравствуйте энгельса пятьдесят четыре холодная ...,check_ticket_status,no_request_accidental_call
+доллар добрый день она сиреневая двадцать шесть кв...,check_ticket_status,no_request_accidental_call
+девушка драка скажите пожалуйста может сказать мен...,check_ticket_status,no_request_accidental_call
+доброе утро островского сорок два семьдесят два оп...,check_ticket_status,no_request_accidental_call
+девушка меня уже второй раз вам звоню уже два с по...,check_ticket_status,no_request_accidental_call
+здравствуйте мирошниченко сорок один оставляла зая...,check_ticket_status,no_request_accidental_call
+александр здравствуйте ещё раз я звонила вам по по...,check_ticket_status,no_request_accidental_call
+садовая одинадцать восемь первый подъезд второй эт...,check_ticket_status,no_request_accidental_call
+здравствуйте девушка можно узнать когда исполнится...,check_ticket_status,no_request_accidental_call
+добрый вечер оксана сиреневая сиреневого двенадцат...,check_ticket_status,no_request_accidental_call
+здравствуйте сейчас уже почти ноябрь я уже как мес...,check_ticket_status,no_request_accidental_call
+надюшка добрый вечер линеечка вина почему вы горяч...,check_ticket_status,no_request_accidental_call
+здравствуйте я вчера делала заявку на электрика он...,check_ticket_status,no_request_accidental_call
+здравствуйте оставляли заявку в девять утра четыре...,check_ticket_status,no_request_accidental_call
+добрый день хотел узнать что по заявке сообществе ...,check_ticket_status,no_request_accidental_call
+двадцать лет октября тридцать восемь мб но вчера з...,check_ticket_status,no_request_accidental_call
+пять виктория беспокоит комсомольская восемнадцать...,check_ticket_status,no_request_accidental_call
+приветствую вас первомайская двадцать квартира вос...,check_ticket_status,no_request_accidental_call
+добрый день а подскажите пожалуйста заявочку вчера...,check_ticket_status,no_request_accidental_call
+девушка тентюковской рикошета верка была сделана в...,check_ticket_status,no_request_accidental_call
+да здрасьте девушка я узнать по поводу электричест...,check_ticket_status,no_request_accidental_call
+здравствуйте я по горячему счётчику хотела установ...,check_ticket_status,no_request_accidental_call
+девушка вы уже третий день это по идее помогаете н...,check_ticket_status,no_request_accidental_call
+здравствуйте светлана я по поводу заявки тридцать ...,check_ticket_status,no_request_accidental_call
+здравствуйте наталья я оставляла заявку больше час...,check_ticket_status,no_request_accidental_call
+здрасте ольга барыкина четыре город люберцы отсутс...,check_ticket_status,no_request_accidental_call
+волгоградская один дробь пять квартире я уже вызыв...,check_ticket_status,no_request_accidental_call
+здравствуйте скажите пожалуйста у меня такой вопро...,check_ticket_status,no_request_accidental_call
+але здравствуйте будьте любезны корабли строителей...,check_ticket_status,no_request_accidental_call
+здравствуйте у меня заявка двенадцать ноль три нет...,check_ticket_status,no_request_accidental_call
+здравствуйте скажите пожалуйста мы вчера заявку де...,check_ticket_status,no_request_accidental_call
+какой у вас график работы...,company_basic_info,create_ticket
+когда вы работаете...,company_basic_info,request_operator
+до скольки вы работаете...,company_basic_info,request_operator
+во сколько открываетесь...,company_basic_info,create_ticket
+когда закрываетесь...,company_basic_info,create_ticket
+вы работаете в выходные...,company_basic_info,request_operator
+работаете ли в субботу...,company_basic_info,request_operator
+работаете ли в воскресенье...,company_basic_info,request_operator
+есть ли обеденный перерыв...,company_basic_info,request_operator
+когда технический перерыв...,company_basic_info,request_operator
+какой адрес вашего офиса...,company_basic_info,request_operator
+где вы находитесь...,company_basic_info,create_ticket
+как до вас добраться...,company_basic_info,create_ticket
+ваш адрес...,company_basic_info,request_operator
+адрес управляющей компании...,company_basic_info,company_basic_info
+адрес ТСЖ...,company_basic_info,request_operator
+где ваш офис...,company_basic_info,create_ticket
+номер офиса...,company_basic_info,request_operator
+этаж офиса...,company_basic_info,create_ticket
+вход с какой стороны...,company_basic_info,create_ticket
+здравствуйте скажите пожалуйста это стаж подумал и...,company_basic_info,no_request_accidental_call
+здравствуйте а мне бы как-то попасть в эту управля...,company_basic_info,no_request_accidental_call
+брат синельников три те вот откуда два да мёд сине...,company_basic_info,no_request_accidental_call
+да ведь ваша тётя колени на тридцать семь двадцать...,create_ticket,submit_meter_readings
+ёлку хуторской два банкира сто двадцать этапе авто...,create_ticket,no_request_accidental_call
+а здравствуйте скажите едем сезоне вам может вызва...,create_ticket,no_request_accidental_call
+но это невозможно здравствуй девушка звоню второй ...,create_ticket,no_request_accidental_call
+здравствуйте рядовой одиннадцать вас опять свет вы...,create_ticket,no_request_accidental_call
+здравствуйте а нам бы общий стояк трубы прочистить...,create_ticket,no_request_accidental_call
+здравствуйте домком механизаторов пять у нас канал...,create_ticket,no_request_accidental_call
+здравствуйте ольга не свет не работает что то с вы...,create_ticket,no_request_accidental_call
+девушка скажите пожалуйста здравствуйте во-первых ...,create_ticket,no_request_accidental_call
+здравствуйте ленина сорок четыре скажите пожалуйст...,create_ticket,no_request_accidental_call
+здравствуйте будьте любезны у меня потёк бачок в т...,create_ticket,no_request_accidental_call
+добрый день подскажите пожалуйста четвертая поселк...,create_ticket,no_request_accidental_call
+здравствуйте я поселок кингисеппский дом двенадцат...,create_ticket,no_request_accidental_call
+здравствуйте вас беспокоит проспект машиностроител...,create_ticket,no_request_accidental_call
+здравствуйте управляющей компании это разложил ква...,create_ticket,no_request_accidental_call
+здравствуйте оксана вот в курс дел я да плачет о с...,create_ticket,no_request_accidental_call
+делать победы как труба поселок мелькомбинат два у...,create_ticket,no_request_accidental_call
+это уже пятый человек кто со мной говорит девушка ...,create_ticket,no_request_accidental_call
+чувствуете будто дружба девять по десять седьмой к...,create_ticket,no_request_accidental_call
+здравствуйте у нас дома полотенцесушитель провал м...,create_ticket,no_request_accidental_call
+здравствуйте северный проезд дети девушка у нас в ...,create_ticket,no_request_accidental_call
+здравствуйте твой вопрос на засыпку такого плана п...,create_ticket,no_request_accidental_call
+здравствуйте так девушка ленина два тридцать один ...,create_ticket,no_request_accidental_call
+здравствуйте я звонил мне надо сантехника пригласи...,create_ticket,no_request_accidental_call
+здравствуйте девочки это посёлок ленина заречье ше...,create_ticket,no_request_accidental_call
+пролетарская один б второй подъезд семьдесят перва...,create_ticket,no_request_accidental_call
+здравствуйте девушка у нас такой вопрос у нас в ва...,create_ticket,no_request_accidental_call
+здравствуйте а примите пожалуйста заявку город кам...,create_ticket,no_request_accidental_call
+мирошниченко сорок копеек предполагали по конкурсу...,create_ticket,no_request_accidental_call
+алло здравствуйте девочки пионерская девятнадцать ...,create_ticket,no_request_accidental_call
+машинку надо откачать садик барабинская десять чет...,create_ticket,no_request_accidental_call
+алло елена добрый день у меня на кухне побежал к в...,create_ticket,no_request_accidental_call
+здравствуйте подскажите пожалуйста вы сиреневую пя...,create_ticket,no_request_accidental_call
+здравствуйте и без успокоить так и куб под сто два...,create_ticket,no_request_accidental_call
+здравствуйте девушка этого меркулова сорок один дв...,create_ticket,no_request_accidental_call
+декабристов пять четырнадцать я хочу заявку назад ...,create_ticket,no_request_accidental_call
+здравствуй ворошилов сто двадцать один второй подъ...,create_ticket,no_request_accidental_call
+алло девушка нахимова тринадцать у нас поменяли ба...,create_ticket,no_request_accidental_call
+дальше советская сто восемнадцать второй подъезда ...,create_ticket,no_request_accidental_call
+добрый день это вас успокоит по поводу замена водо...,create_ticket,no_request_accidental_call
+здравствуйте вопрос такой ну разбился градусник рт...,create_ticket,no_request_accidental_call
+здравствуйте меня топит сверху седьмое ноября дом ...,create_ticket,no_request_accidental_call
+здравствуйте примите заявку пожалуйста по адресу м...,create_ticket,no_request_accidental_call
+але здравствуйте беляева тридцать семь корпус один...,create_ticket,no_request_accidental_call
+але доброе утро девушкою я проживаю протянули трид...,create_ticket,no_request_accidental_call
+але а здравствуйте ростелекома беспокоит у нас воз...,create_ticket,no_request_accidental_call
+девушка доброе утро рабочий день начинается как я ...,create_ticket,no_request_accidental_call
+здравствуйте мира пятнадцать уорд вперёд восемь у ...,create_ticket,no_request_accidental_call
+здравствуйте это мы построители тридцать два бы бе...,create_ticket,no_request_accidental_call
+здравствуйте скажите пожалуйста строители сто трин...,create_ticket,no_request_accidental_call
+добрый день девушка вот до меня батарея половина н...,create_ticket,no_request_accidental_call
+кораблестроитель девятнадцать корпус один двадцать...,create_ticket,no_request_accidental_call
+добрый день елена это вас беспокоит тельмана двадц...,create_ticket,no_request_accidental_call
+алло здравствуйте девушка вас беспокоит по адресу ...,create_ticket,no_request_accidental_call
+здравствуйте диспетчер гори с наступающим новым го...,create_ticket,no_request_accidental_call
+здравствуйте скажите пожалуйста вчера включения во...,create_ticket,no_request_accidental_call
+але алло здравствуйте первомайская семьдесят четвё...,create_ticket,no_request_accidental_call
+о вот а ну просто вот оно наше шансон был потоп я ...,create_ticket,no_request_accidental_call
+алло а здравствуйте вас здравствуйте скажите пожал...,create_ticket,no_request_accidental_call
+здравствуйте ольга ленина сто шесть квартира сорок...,create_ticket,no_request_accidental_call
+у подъезда с тобой надо посадить или ты знаешь але...,create_ticket,no_request_accidental_call
+здравствуйте наталья а у нас такая проблема мы наш...,create_ticket,no_request_accidental_call
+игра все закрыты заявочка пожалуйста город пятигор...,create_ticket,no_request_accidental_call
+здравствуйте подскажите пожалуйста вот такая пробл...,create_ticket,no_request_accidental_call
+нахимова один сорок пять третий подъезд мой этаж л...,create_ticket,submit_meter_readings
+здравствуйте проспект московский сорок три корпус ...,create_ticket,no_request_accidental_call
+здравствуйте подскажите пожалуйста у меня пулемётч...,create_ticket,no_request_accidental_call
+здравствуйте вам звонят с улицы пушкина семнадцато...,create_ticket,no_request_accidental_call
+а здравствуйте а можно электрика вызвать у меня чт...,create_ticket,no_request_accidental_call
+добрый день энергетиков семь а квартиры сорок трет...,create_ticket,no_request_accidental_call
+добрый день девушка то вот старший по советской ше...,create_ticket,no_request_accidental_call
+да здравствует съёмки на восемь что тот воды холод...,create_ticket,no_request_accidental_call
+да юнг сибирский дом десять вам нужно сегодня дать...,create_ticket,no_request_accidental_call
+здравствуйте балтийская тридцать три семьдесят дев...,create_ticket,no_request_accidental_call
+здравствуйте сорок лет победы сто восемьдесят восе...,create_ticket,no_request_accidental_call
+разврат сегодня это самый семь дробь два квартира ...,create_ticket,no_request_accidental_call
+девушку графский проспект дружбы народов пятьдесят...,create_ticket,no_request_accidental_call
+подтверждает что может здравствуйте а можно нам сл...,create_ticket,no_request_accidental_call
+линейку надо менять течёт вся у ка приезжала приез...,create_ticket,no_request_accidental_call
+улица барыкина дом семь корпус два первый подъезд ...,create_ticket,no_request_accidental_call
+доброе утро красноводска бульвар двадцать пять пят...,create_ticket,no_request_accidental_call
+здравствуйте наталья красавинская один пятый подъе...,create_ticket,no_request_accidental_call
+здравствуйте скажите пожалуйста как настал день ли...,create_ticket,no_request_accidental_call
+данный бред это адрес люберцы вертолётная дом деся...,create_ticket,no_request_accidental_call
+але нахабино московская область дом пять квартира ...,create_ticket,no_request_accidental_call
+здравствуйте я беспокою вас из путилково садовый д...,create_ticket,no_request_accidental_call
+выпивает здравствуйте девушка у нас второй подъезд...,create_ticket,submit_meter_readings
+здравствуйте у нас на якова потаповича двенадцать ...,create_ticket,no_request_accidental_call
+доброе утро делать то что просто день сто тридцать...,create_ticket,no_request_accidental_call
+здравствуйте скажите пожалуйста отопление когда по...,create_ticket,no_request_accidental_call
+хотя заболталась добрый вечер на заявку примите ав...,create_ticket,no_request_accidental_call
+день добрый подскажите документ уточнить хочу у на...,create_ticket,no_request_accidental_call
+колльберг здравствуйте беринга тридцать два корпус...,create_ticket,no_request_accidental_call
+здравствуйте девушка из дачного посёлка пятнадцать...,create_ticket,no_request_accidental_call
+добрый день это охрана жила луку приписать босфор ...,create_ticket,no_request_accidental_call
+все девчонки да ирина доброе утро и омский район п...,create_ticket,no_request_accidental_call
+здравствуйте а дом четырнадцать б улица пионерская...,create_ticket,no_request_accidental_call
+здравствуйте девушка у меня такая проблема мне вос...,create_ticket,no_request_accidental_call
+алло здравствуйте все восьмому комплекс четвёртый ...,create_ticket,no_request_accidental_call
+алло здравствуйте ленина двадцать шесть квартира с...,create_ticket,no_request_accidental_call
+здравствуйте у меня свет отключился я гладила и ви...,create_ticket,no_request_accidental_call
+пять два у меня холодные батарея замёрзла квартире...,create_ticket,no_request_accidental_call
+нам здравствуйте из горячего крана течёт холодная ...,create_ticket,no_request_accidental_call
+девушка здравствуйте вот беспокоюсь галушин опять ...,create_ticket,no_request_accidental_call
+алло здравствуйте у нас в ванной дозор агрис улица...,create_ticket,no_request_accidental_call
+здравствуйте я хотел бы оставить заявку в фонд для...,create_ticket,no_request_accidental_call
+а сейчас папа даст тарелочку алло девочка примите ...,create_ticket,no_request_accidental_call
+добрый день ольга значит машиностроителей один фок...,create_ticket,no_request_accidental_call
+алло здравствуйте адрес сергея лазо двадцать девят...,create_ticket,no_request_accidental_call
+здравствуйте у нас по адресу улица карякина дом пя...,create_ticket,no_request_accidental_call
+здравствуйте курсе вам ещё не говорили что у нас в...,create_ticket,no_request_accidental_call
+а здравствуй моя фамилия огоньков вчера вызывали с...,create_ticket,no_request_accidental_call
+здравствуйте скажите пожалуйста мне у меня счётчик...,create_ticket,no_request_accidental_call
+тройка здравствуйте можно заявочку оставить шестна...,create_ticket,no_request_accidental_call
+ну воскресенская сто четыре топит у нас тут своё с...,create_ticket,company_basic_info
+заводское шоссе шестьдесят квартиру сто восемь в о...,create_ticket,no_request_accidental_call
+здравствуйте девушка помочь вам больше тебе не зна...,create_ticket,no_request_accidental_call
+добрый день у меня двенадцать четвёртый подъезд дв...,create_ticket,no_request_accidental_call
+добрый день подскажите пожалуйста при крючке проле...,create_ticket,no_request_accidental_call
+надо прислать сантехника я заливаю нижний этаж юби...,create_ticket,no_request_accidental_call
+здравствуйте барвенково пятьдесят четыре а квартир...,create_ticket,no_request_accidental_call
+алло здравствуйте а можно узнать кому можно обрати...,create_ticket,no_request_accidental_call
+месте заявочку хотел делать на ремонт кровли я тут...,create_ticket,no_request_accidental_call
+здравствуйте можно заказать замену и поверку счётч...,create_ticket,no_request_accidental_call
+а омская двадцать шесть квартира сто так пятый эта...,create_ticket,no_request_accidental_call
+здравствуйте подскажите пожалуйста на центральный ...,create_ticket,no_request_accidental_call
+але здравствуйте у нас на около пятнадцатого дома ...,create_ticket,no_request_accidental_call
+здравствуйте вот у меня молодёжная шесть сорок чет...,create_ticket,no_request_accidental_call
+я буду проворачивать все спасибо большое занять то...,no_request_accidental_call,request_operator
+здравствуйте вызывали приезжал просто что написали...,no_request_accidental_call,no_request_accidental_call
+слава богу погодите...,no_request_accidental_call,create_ticket
+е я вам все назвала когда начинали над вами беседу...,no_request_accidental_call,no_request_accidental_call
+мало алло...,no_request_accidental_call,request_operator
+было два вот сейчас куда охотнее она тебя девушка ...,no_request_accidental_call,no_request_accidental_call
+отбой...,no_request_accidental_call,create_ticket
+все спасибо до свидания...,no_request_accidental_call,billing_consultation
+нет вопросов больше...,no_request_accidental_call,request_operator
+я просто слушал...,no_request_accidental_call,request_operator
+ничего не говорите я вешаю...,no_request_accidental_call,no_request_accidental_call
+извините за беспокойство...,no_request_accidental_call,request_operator
+сорри не туда...,no_request_accidental_call,create_ticket
+ошибочка вышла...,no_request_accidental_call,create_ticket
+не тот номер набрал...,no_request_accidental_call,request_operator
+думал это другая служба...,no_request_accidental_call,request_operator
+я думал тут техподдержка...,no_request_accidental_call,request_operator
+мне не сюда...,no_request_accidental_call,create_ticket
+давайте я перезвоню...,no_request_accidental_call,request_operator
+я потом наберу...,no_request_accidental_call,create_ticket
+пока не нужно ничего...,no_request_accidental_call,create_ticket
+все решил сам...,no_request_accidental_call,request_operator
+сосед помог спасибо...,no_request_accidental_call,request_operator
+уже вызвал другую службу...,no_request_accidental_call,request_operator
+нужен специалист...,request_operator,request_operator
+это бот или человек...,request_operator,create_ticket
+вы робот...,request_operator,create_ticket
+я с ботом разговариваю...,request_operator,request_operator
+достаточно бота дайте человека...,request_operator,request_operator
+не понимаю робота...,request_operator,create_ticket
+робот меня не понимает...,request_operator,create_ticket
+бот тупит...,request_operator,create_ticket
+не хочу с автоответчиком говорить...,request_operator,request_operator
+выключите робота...,request_operator,request_operator
+отключите бота...,request_operator,create_ticket
+живого человека позовите...,request_operator,request_operator
+оператор на линии есть...,request_operator,request_operator
+когда будет оператор...,request_operator,request_operator
+сколько ждать оператора...,request_operator,request_operator
+соедините с оператором срочно...,request_operator,request_operator
+аварийная ситуация нужен человек...,request_operator,check_ticket_status
+проблема не решается нужен оператор...,request_operator,request_operator
+я не могу объяснить боту...,request_operator,billing_consultation
+сложная ситуация нужен специалист...,request_operator,request_operator
+хочу уточнить у человека...,request_operator,request_operator
+мне нужно личное общение...,request_operator,no_request_accidental_call
+позовите кого-нибудь...,request_operator,request_operator
+есть кто живой...,request_operator,create_ticket
+алло человек есть...,request_operator,request_operator
+соедините с тем кто понимает...,request_operator,create_ticket
+дайте того кто может помочь...,request_operator,request_operator
+не робот а человек нужен...,request_operator,request_operator
+хватит меня гонять дайте оператора...,request_operator,request_operator
+я требую оператора...,request_operator,request_operator
+алло здравствуйте подскажите пожалуйста как мне с ...,request_operator,no_request_accidental_call
+здравствуй везёт хотел бы узнать как вам показания...,submit_meter_readings,no_request_accidental_call
+передать паказания счётчиков...,submit_meter_readings,create_ticket
+передать паказания счётчиков...,submit_meter_readings,create_ticket
+хочу сдать показанья...,submit_meter_readings,create_ticket
+записать показания [пауза] воды и света...,submit_meter_readings,submit_meter_readings
+отправить паказатели...,submit_meter_readings,request_operator
+сообщить данные со счетчикоф...,submit_meter_readings,request_operator
+внести показания за месяц...,submit_meter_readings,request_operator
+продиктовать циферки со счетчиков...,submit_meter_readings,submit_meter_readings
+нужно передать даные счетчиков...,submit_meter_readings,request_operator
+хочу передать показания эээ за текущий месяц...,submit_meter_readings,no_request_accidental_call
+сдача показаний ну как это...,submit_meter_readings,request_operator
+показания воды [пауза] холодной...,submit_meter_readings,no_request_accidental_call
+показания света ээ электричества...,submit_meter_readings,request_operator
+показания горячей воды и холодной...,submit_meter_readings,no_request_accidental_call
+показания газа в квартире...,submit_meter_readings,request_operator
+показания отопления щас продиктую...,submit_meter_readings,request_operator
+здравствуй везёт хотел бы узнать как вам показания...,submit_meter_readings,no_request_accidental_call

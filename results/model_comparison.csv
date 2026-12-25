@@ -1,0 +1,4 @@
+model,test_accuracy,test_f1_macro,p95_latency_ms
+Fine-tuned rubert-tiny2,0.8673,0.8783,3.322
+TF-IDF + LinearSVC,0.8265,0.8417,0.657
+Zero-Shot rubert-tiny2,0.1156,0.1874,8.1

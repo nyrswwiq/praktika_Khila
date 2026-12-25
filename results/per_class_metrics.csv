@@ -1,0 +1,8 @@
+intent,precision,recall,f1,support
+submit_meter_readings,1.0,1.0,1.0,18
+billing_consultation,1.0,0.8947,0.9444,19
+request_operator,1.0,0.8387,0.9123,31
+no_request_accidental_call,0.8519,0.9583,0.902,24
+create_ticket,0.8038,0.9922,0.8881,128
+company_basic_info,0.8696,0.8696,0.8696,23
+check_ticket_status,0.96,0.4706,0.6316,51

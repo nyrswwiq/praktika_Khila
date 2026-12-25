@@ -1,0 +1,19 @@
+model,threshold,coverage,abstention_rate,accuracy_on_accepted,f1_macro_on_accepted
+Fine-tuned rubert-tiny2,0.1,1.0,0.0,0.8673,0.8783
+Fine-tuned rubert-tiny2,0.15,1.0,0.0,0.8673,0.8783
+Fine-tuned rubert-tiny2,0.2,1.0,0.0,0.8673,0.8783
+Fine-tuned rubert-tiny2,0.25,1.0,0.0,0.8673,0.8783
+Fine-tuned rubert-tiny2,0.3,1.0,0.0,0.8673,0.8783
+Fine-tuned rubert-tiny2,0.35,0.9864,0.0136,0.8759,0.8883
+Fine-tuned rubert-tiny2,0.4,0.983,0.017,0.8754,0.8878
+Fine-tuned rubert-tiny2,0.45,0.966,0.034,0.8803,0.8986
+Fine-tuned rubert-tiny2,0.5,0.9286,0.0714,0.8938,0.9114
+Fine-tuned rubert-tiny2,0.55,0.898,0.102,0.9205,0.935
+Fine-tuned rubert-tiny2,0.6,0.8605,0.1395,0.9328,0.9377
+Fine-tuned rubert-tiny2,0.65,0.8231,0.1769,0.9463,0.95
+Fine-tuned rubert-tiny2,0.7,0.7687,0.2313,0.9513,0.9483
+Fine-tuned rubert-tiny2,0.75,0.6939,0.3061,0.9559,0.9379
+Fine-tuned rubert-tiny2,0.8,0.568,0.432,0.976,0.9012
+Fine-tuned rubert-tiny2,0.85,0.2619,0.7381,1.0,1.0
+Fine-tuned rubert-tiny2,0.9,0.0646,0.9354,1.0,1.0
+Fine-tuned rubert-tiny2,0.95,0.0,1.0,,

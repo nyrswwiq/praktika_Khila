@@ -1,0 +1,40 @@
+text_preview,intent,pred,confidence
+здравствуйте я по горячему счётчику хотела установ...,check_ticket_status,create_ticket,0.8306
+надюшка добрый вечер линеечка вина почему вы горяч...,check_ticket_status,create_ticket,0.8096
+пять виктория беспокоит комсомольская восемнадцать...,check_ticket_status,create_ticket,0.8068
+добрый вечер маргарита с утра оставляла заявочку п...,check_ticket_status,create_ticket,0.8017
+але здравствуйте будьте любезны корабли строителей...,check_ticket_status,create_ticket,0.7968
+доброе утро островского сорок два семьдесят два оп...,check_ticket_status,create_ticket,0.7955
+здрасте ольга барыкина четыре город люберцы отсутс...,check_ticket_status,create_ticket,0.793
+приветствую вас первомайская двадцать квартира вос...,check_ticket_status,create_ticket,0.7683
+оно примите пожалуйста заявку ента в микрорайоне м...,check_ticket_status,create_ticket,0.7623
+здравствуйте подскажите пожалуйста бородино десять...,check_ticket_status,create_ticket,0.735
+здравствуйте институтская тринадцать корпус один к...,check_ticket_status,create_ticket,0.7224
+брат синельников три те вот откуда два да мёд сине...,company_basic_info,create_ticket,0.6726
+волгоградская один дробь пять квартире я уже вызыв...,check_ticket_status,create_ticket,0.6521
+бот тупит...,request_operator,no_request_accidental_call,0.6309
+девушка тентюковской рикошета верка была сделана в...,check_ticket_status,create_ticket,0.6097
+а здравствуйте энгельса пятьдесят четыре холодная ...,check_ticket_status,create_ticket,0.6095
+девушка вы уже третий день это по идее помогаете н...,check_ticket_status,create_ticket,0.6002
+здравствуйте меня зовут денис самаровской один чет...,check_ticket_status,create_ticket,0.5918
+да здрасьте девушка я узнать по поводу электричест...,check_ticket_status,create_ticket,0.5752
+да добрый день а у вас улица головина и дела их мо...,check_ticket_status,create_ticket,0.5694
+девушка меня уже второй раз вам звоню уже два с по...,check_ticket_status,create_ticket,0.5529
+добрый вечер оксана сиреневая сиреневого двенадцат...,check_ticket_status,create_ticket,0.5294
+здравствуйте примите заявку пожалуйста по адресу м...,create_ticket,check_ticket_status,0.523
+солнечная пять квартира двенадцать зеленоградск по...,check_ticket_status,create_ticket,0.5161
+але добрый день это вас беспокоит диспетчерская ми...,check_ticket_status,create_ticket,0.5117
+двенадцать а семнадцать о второй подвал канализаци...,check_ticket_status,create_ticket,0.5105
+робот меня не понимает...,request_operator,no_request_accidental_call,0.5068
+садовая одинадцать восемь первый подъезд второй эт...,check_ticket_status,create_ticket,0.501
+бухгалтерия работает сегодня...,billing_consultation,company_basic_info,0.5001
+я с ботом разговариваю...,request_operator,no_request_accidental_call,0.4986
+было два вот сейчас куда охотнее она тебя девушка ...,no_request_accidental_call,create_ticket,0.496
+здравствуйте сейчас уже почти ноябрь я уже как мес...,check_ticket_status,create_ticket,0.4902
+доллар добрый день она сиреневая двадцать шесть кв...,check_ticket_status,create_ticket,0.4601
+здравствуйте скажите пожалуйста у меня такой вопро...,check_ticket_status,create_ticket,0.4511
+вы робот...,request_operator,company_basic_info,0.4479
+где мой лицевой счет...,billing_consultation,company_basic_info,0.4423
+здравствуйте скажите пожалуйста это стаж подумал и...,company_basic_info,create_ticket,0.348
+здравствуйте а мне бы как-то попасть в эту управля...,company_basic_info,create_ticket,0.3293
+отключите бота...,request_operator,no_request_accidental_call,0.3102

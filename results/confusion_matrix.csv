@@ -1,0 +1,8 @@
+,billing_consultation,check_ticket_status,company_basic_info,create_ticket,no_request_accidental_call,request_operator,submit_meter_readings
+billing_consultation,17,0,2,0,0,0,0
+check_ticket_status,0,24,0,27,0,0,0
+company_basic_info,0,0,20,3,0,0,0
+create_ticket,0,1,0,127,0,0,0
+no_request_accidental_call,0,0,0,1,23,0,0
+request_operator,0,0,1,0,4,26,0
+submit_meter_readings,0,0,0,0,0,0,18
